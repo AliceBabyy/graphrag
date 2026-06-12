@@ -1,0 +1,2 @@
+# graphrag
+一个基于知识图谱graphrag和传统rag的智能学习系统
